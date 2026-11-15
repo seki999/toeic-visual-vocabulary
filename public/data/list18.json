@@ -1730,6 +1730,78 @@
       "tags": [],
       "notes": "",
       "sourceKey": "a51ceeb352a31131e5764c9b7bb8d553bee906a1ab2cdbc20e7ebe9a4eef8935"
+    },
+    {
+      "word": "strip",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/strɪp/",
+        "us": "/strɪp/"
+      },
+      "meaning": "条；带；狭长地带",
+      "collocation": {
+        "en": "a strip of land",
+        "zh": "一条狭长地带"
+      },
+      "example": {
+        "en": "There is a narrow strip of land between the two countries.",
+        "zh": "两国之间有一条狭长的缓冲地带。"
+      },
+      "id": "v000899",
+      "images": [
+        {
+          "id": "generated-v000899",
+          "src": "images/list18/v000899.webp",
+          "alt": "strip: a strip of land",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "1c2821f219a9f9c0a4e6418700d2d2f14a8ae5b0dbd7ea04b359eecce8a3bf57"
+    },
+    {
+      "word": "strip",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/strɪp/",
+        "us": "/strɪp/"
+      },
+      "meaning": "剥去；除去",
+      "collocation": {
+        "en": "strip away",
+        "zh": "剥去；去除"
+      },
+      "example": {
+        "en": "The workers are stripping away the old paint from the wall.",
+        "zh": "工人正在把旧油漆从墙上刮掉。"
+      },
+      "id": "v000900",
+      "images": [
+        {
+          "id": "generated-v000900",
+          "src": "images/list18/v000900.webp",
+          "alt": "strip: strip away",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "950288e85e37b42b30265dcd6f9b9078d33652d57143ba647e147b784dbee45d"
     }
   ]
 }

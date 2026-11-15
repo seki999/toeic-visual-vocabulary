@@ -1,0 +1,1807 @@
+{
+  "id": "list19",
+  "title": "List 19",
+  "description": "TOEIC Vocabulary",
+  "items": [
+    {
+      "word": "subside",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/səbˈsaɪd/",
+        "us": "/səbˈsaɪd/"
+      },
+      "meaning": "减弱；平息；消退",
+      "collocation": {
+        "en": "subside gradually",
+        "zh": "逐渐减弱"
+      },
+      "example": {
+        "en": "The storm gradually subsided after midnight.",
+        "zh": "暴风雨在午夜后逐渐减弱。"
+      },
+      "id": "v000901",
+      "images": [
+        {
+          "id": "generated-v000901",
+          "src": "images/list19/v000901.webp",
+          "alt": "subside: subside gradually",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "75d51b632d3a3ca3722df354446ba78b2733f9e74e0b15e29878fbe8996e644c"
+    },
+    {
+      "word": "substantial",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/səbˈstænʃl/",
+        "us": "/səbˈstænʃl/"
+      },
+      "meaning": "大量的；重大的；实质性的",
+      "collocation": {
+        "en": "substantial increase",
+        "zh": "大幅增长"
+      },
+      "example": {
+        "en": "Sales showed a substantial increase this year.",
+        "zh": "今年销售额出现了大幅增长。"
+      },
+      "id": "v000902",
+      "images": [
+        {
+          "id": "generated-v000902",
+          "src": "images/list19/v000902.webp",
+          "alt": "substantial: substantial increase",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2b01f7762d125d45fbc8684adaac380688e96b093c77484e05493005949003e5"
+    },
+    {
+      "word": "sway",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/sweɪ/",
+        "us": "/sweɪ/"
+      },
+      "meaning": "摇摆；使动摇",
+      "collocation": {
+        "en": "sway back and forth",
+        "zh": "来回摇摆"
+      },
+      "example": {
+        "en": "The trees swayed back and forth in the strong wind.",
+        "zh": "树木在强风中来回摇摆。"
+      },
+      "id": "v000903",
+      "images": [
+        {
+          "id": "generated-v000903",
+          "src": "images/list19/v000903.webp",
+          "alt": "sway: sway back and forth",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "bf52a62f3cf91b5dd91d859fd7a56688cf51714f420304b871a02ae182a38d7e"
+    },
+    {
+      "word": "sway",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/sweɪ/",
+        "us": "/sweɪ/"
+      },
+      "meaning": "影响；说服",
+      "collocation": {
+        "en": "sway public opinion",
+        "zh": "影响公众舆论"
+      },
+      "example": {
+        "en": "The speech may sway public opinion.",
+        "zh": "这次演讲可能会影响公众舆论。"
+      },
+      "id": "v000904",
+      "images": [
+        {
+          "id": "generated-v000904",
+          "src": "images/list19/v000904.webp",
+          "alt": "sway: sway public opinion",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "c0e60b545a2066393a34d5cc7a0103e0c1f8afc682965489e91c718609f713e0"
+    },
+    {
+      "word": "sway",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/sweɪ/",
+        "us": "/sweɪ/"
+      },
+      "meaning": "影响力；支配力",
+      "collocation": {
+        "en": "hold sway",
+        "zh": "占支配地位"
+      },
+      "example": {
+        "en": "The company once held sway over the local market.",
+        "zh": "这家公司曾长期主导当地市场。"
+      },
+      "id": "v000905",
+      "images": [
+        {
+          "id": "generated-v000905",
+          "src": "images/list19/v000905.webp",
+          "alt": "sway: hold sway",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "e5b5ef87d0b16b1232700616b18178e0099a5fd8f977eba4f118a06f1652046c"
+    },
+    {
+      "word": "telescope",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈtelɪskəʊp/",
+        "us": "/ˈtelɪskoʊp/"
+      },
+      "meaning": "望远镜",
+      "collocation": {
+        "en": "space telescope",
+        "zh": "太空望远镜"
+      },
+      "example": {
+        "en": "Scientists use a space telescope to observe distant galaxies.",
+        "zh": "科学家利用太空望远镜观察遥远星系。"
+      },
+      "id": "v000906",
+      "images": [
+        {
+          "id": "generated-v000906",
+          "src": "images/list19/v000906.webp",
+          "alt": "telescope: space telescope",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2fc68a75b692cf46b866aa13000093597f4eea1ca58d94cd5e3d4dd617312fac"
+    },
+    {
+      "word": "telescope",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈtelɪskəʊp/",
+        "us": "/ˈtelɪskoʊp/"
+      },
+      "meaning": "缩短；叠缩",
+      "collocation": {
+        "en": "telescope into",
+        "zh": "压缩成……"
+      },
+      "example": {
+        "en": "Several months of work were telescoped into a few weeks.",
+        "zh": "几个月的工作被压缩到几周内完成。"
+      },
+      "id": "v000907",
+      "images": [
+        {
+          "id": "generated-v000907",
+          "src": "images/list19/v000907.webp",
+          "alt": "telescope: telescope into",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "4675c5961b7ffb290752601771d849d37e6d880fe8a49a30b21222062a96f1e1"
+    },
+    {
+      "word": "theatrical",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/θiˈætrɪkl/",
+        "us": "/θiˈætrɪkl/"
+      },
+      "meaning": "戏剧的；夸张做作的",
+      "collocation": {
+        "en": "theatrical performance",
+        "zh": "戏剧表演"
+      },
+      "example": {
+        "en": "The school held an excellent theatrical performance.",
+        "zh": "学校举办了一场精彩的戏剧表演。"
+      },
+      "id": "v000908",
+      "images": [
+        {
+          "id": "generated-v000908",
+          "src": "images/list19/v000908.webp",
+          "alt": "theatrical: theatrical performance",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a0285604b4ad3154a363d6d9ed57756c18c221e211e6a59c392adcce38b30087"
+    },
+    {
+      "word": "transfusion",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/trænsˈfjuːʒn/",
+        "us": "/trænsˈfjuːʒn/"
+      },
+      "meaning": "输血",
+      "collocation": {
+        "en": "blood transfusion",
+        "zh": "输血"
+      },
+      "example": {
+        "en": "The patient needed a blood transfusion after surgery.",
+        "zh": "患者手术后需要输血。"
+      },
+      "id": "v000909",
+      "images": [
+        {
+          "id": "generated-v000909",
+          "src": "images/list19/v000909.webp",
+          "alt": "transfusion: blood transfusion",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "fa94f88c35edbb50df4dc011eaef6a7c791dada0471eeb65718ecb69def4782b"
+    },
+    {
+      "word": "traverse",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/trəˈvɜːs/",
+        "us": "/trəˈvɜːrs/"
+      },
+      "meaning": "横穿；穿越",
+      "collocation": {
+        "en": "traverse a region",
+        "zh": "穿越一个地区"
+      },
+      "example": {
+        "en": "The expedition spent several days traversing the mountain region.",
+        "zh": "探险队花了数天穿越山区。"
+      },
+      "id": "v000910",
+      "images": [
+        {
+          "id": "generated-v000910",
+          "src": "images/list19/v000910.webp",
+          "alt": "traverse: traverse a region",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "77d38afe6ffe9717ab02ad9ef91a12c84e8215a2a2dc8d3686bee751a364260e"
+    },
+    {
+      "word": "traverse",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈtrævɜːs/",
+        "us": "/ˈtrævɜːrs/"
+      },
+      "meaning": "横越；横向路线",
+      "collocation": {
+        "en": "a difficult traverse",
+        "zh": "艰难的横越路线"
+      },
+      "example": {
+        "en": "The climbers completed a difficult traverse.",
+        "zh": "登山者完成了一段艰难的横越路线。"
+      },
+      "id": "v000911",
+      "images": [
+        {
+          "id": "generated-v000911",
+          "src": "images/list19/v000911.webp",
+          "alt": "traverse: a difficult traverse",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "fc9e79c866ec09c4f1c34ad4247da62792cdd8d77d269d5613b1527c12cd82e6"
+    },
+    {
+      "word": "trek",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/trek/",
+        "us": "/trek/"
+      },
+      "meaning": "长途跋涉；远足",
+      "collocation": {
+        "en": "a long trek",
+        "zh": "长途跋涉"
+      },
+      "example": {
+        "en": "They reached the village after a long trek.",
+        "zh": "他们经过长途跋涉才到达村庄。"
+      },
+      "id": "v000912",
+      "images": [
+        {
+          "id": "generated-v000912",
+          "src": "images/list19/v000912.webp",
+          "alt": "trek: a long trek",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "00237c6bfbb48b896904970d0350f49df88d1ef8ea6f4fc6e39600dbf11a2bcd"
+    },
+    {
+      "word": "ultraviolet",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˌʌltrəˈvaɪələt/",
+        "us": "/ˌʌltrəˈvaɪələt/"
+      },
+      "meaning": "紫外线的",
+      "collocation": {
+        "en": "ultraviolet radiation",
+        "zh": "紫外线辐射"
+      },
+      "example": {
+        "en": "Prolonged exposure to ultraviolet radiation can damage the skin.",
+        "zh": "长时间暴露在紫外线下会损伤皮肤。"
+      },
+      "id": "v000913",
+      "images": [
+        {
+          "id": "generated-v000913",
+          "src": "images/list19/v000913.webp",
+          "alt": "ultraviolet: ultraviolet radiation",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "f0667156f7394ce5148a83b4302799e37c865e6c72bece006ce5658ce1dc5a97"
+    },
+    {
+      "word": "unveil",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˌʌnˈveɪl/",
+        "us": "/ˌʌnˈveɪl/"
+      },
+      "meaning": "揭幕；公布",
+      "collocation": {
+        "en": "unveil a new product",
+        "zh": "发布新产品"
+      },
+      "example": {
+        "en": "The company will unveil a new product next week.",
+        "zh": "公司将在下周发布一款新产品。"
+      },
+      "id": "v000914",
+      "images": [
+        {
+          "id": "generated-v000914",
+          "src": "images/list19/v000914.webp",
+          "alt": "unveil: unveil a new product",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6eab9dd42ef9a8da2c0d0753b5a5dd0c08576cf7677a39a75eaa029e1e9be5bc"
+    },
+    {
+      "word": "vertical",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈvɜːtɪkl/",
+        "us": "/ˈvɜːrtɪkl/"
+      },
+      "meaning": "垂直的；纵向的",
+      "collocation": {
+        "en": "vertical line",
+        "zh": "垂直线"
+      },
+      "example": {
+        "en": "Please draw a vertical line on the diagram.",
+        "zh": "请在图上画一条垂直线。"
+      },
+      "id": "v000915",
+      "images": [
+        {
+          "id": "generated-v000915",
+          "src": "images/list19/v000915.webp",
+          "alt": "vertical: vertical line",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "ed3d50c53c99c8e9a264e8c66e721a0d930e6c37d10efb98116dcfc4fbe86ead"
+    },
+    {
+      "word": "vertical",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈvɜːtɪkl/",
+        "us": "/ˈvɜːrtɪkl/"
+      },
+      "meaning": "垂直方向；垂直行业领域",
+      "collocation": {
+        "en": "industry vertical",
+        "zh": "垂直行业"
+      },
+      "example": {
+        "en": "The software mainly targets the finance industry vertical.",
+        "zh": "这款软件主要面向金融垂直行业。"
+      },
+      "id": "v000916",
+      "images": [
+        {
+          "id": "generated-v000916",
+          "src": "images/list19/v000916.webp",
+          "alt": "vertical: industry vertical",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "03c6caec7e1a551fdf9be9a75a4f28f148603022e09ce507aa3d7104bebc62d2"
+    },
+    {
+      "word": "wallow",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈwɒləʊ/",
+        "us": "/ˈwɑːloʊ/"
+      },
+      "meaning": "打滚；沉溺",
+      "collocation": {
+        "en": "wallow in self-pity",
+        "zh": "沉溺于自怜"
+      },
+      "example": {
+        "en": "Instead of wallowing in self-pity, start solving the problem.",
+        "zh": "与其沉溺于自怜，不如开始解决问题。"
+      },
+      "id": "v000917",
+      "images": [
+        {
+          "id": "generated-v000917",
+          "src": "images/list19/v000917.webp",
+          "alt": "wallow: wallow in self-pity",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "96937c17cd97e2f9c7c994c0fe1a10edafafd831302f86080fd64e52b7985a89"
+    },
+    {
+      "word": "indulge",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ɪnˈdʌldʒ/",
+        "us": "/ɪnˈdʌldʒ/"
+      },
+      "meaning": "沉溺；纵容；享受",
+      "collocation": {
+        "en": "indulge in",
+        "zh": "沉迷于；享受……"
+      },
+      "example": {
+        "en": "I occasionally indulge in desserts at the weekend.",
+        "zh": "周末我偶尔会尽情享受甜点。"
+      },
+      "id": "v000918",
+      "images": [
+        {
+          "id": "generated-v000918",
+          "src": "images/list19/v000918.webp",
+          "alt": "indulge: indulge in",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "acc361af5d85eab862d81af580e7ec41213be82a5842616229714e8121df06da"
+    },
+    {
+      "word": "welter",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈweltə(r)/",
+        "us": "/ˈweltər/"
+      },
+      "meaning": "混乱的一堆；纷乱",
+      "collocation": {
+        "en": "a welter of",
+        "zh": "一大堆混乱的……"
+      },
+      "example": {
+        "en": "There was a welter of documents on the desk.",
+        "zh": "桌上堆着一大堆杂乱文件。"
+      },
+      "id": "v000919",
+      "images": [
+        {
+          "id": "generated-v000919",
+          "src": "images/list19/v000919.webp",
+          "alt": "welter: a welter of",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "57a7d266ec631d537533844f43d31f0aa0ede0cdfe30078a6ffe0aeb42485eb5"
+    },
+    {
+      "word": "wedded",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈwedɪd/",
+        "us": "/ˈwedɪd/"
+      },
+      "meaning": "结婚的；执着于……的",
+      "collocation": {
+        "en": "be wedded to",
+        "zh": "执着于……"
+      },
+      "example": {
+        "en": "Management remains wedded to the old way of working.",
+        "zh": "管理层仍然执着于旧的工作方式。"
+      },
+      "id": "v000920",
+      "images": [
+        {
+          "id": "generated-v000920",
+          "src": "images/list19/v000920.webp",
+          "alt": "wedded: be wedded to",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "484645bfb871402a970994b9fc66a7f8025e9517c3b531dd6975e9e7188521f0"
+    },
+    {
+      "word": "whisk",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/wɪsk/",
+        "us": "/wɪsk/"
+      },
+      "meaning": "搅打；迅速带走",
+      "collocation": {
+        "en": "whisk the eggs",
+        "zh": "搅打鸡蛋"
+      },
+      "example": {
+        "en": "Whisk the eggs until smooth.",
+        "zh": "把鸡蛋搅打至均匀。"
+      },
+      "id": "v000921",
+      "images": [
+        {
+          "id": "generated-v000921",
+          "src": "images/list19/v000921.webp",
+          "alt": "whisk: whisk the eggs",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a8bb24848b3c93bb4295faa8117b07071294eaf64cbdf6cd6d0b64bb57929105"
+    },
+    {
+      "word": "accountable",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/əˈkaʊntəbl/",
+        "us": "/əˈkaʊntəbl/"
+      },
+      "meaning": "负有责任的；应负责的",
+      "collocation": {
+        "en": "be accountable for",
+        "zh": "对……负责"
+      },
+      "example": {
+        "en": "The project manager must be accountable for the final outcome.",
+        "zh": "项目经理必须对最终结果负责。"
+      },
+      "id": "v000922",
+      "images": [
+        {
+          "id": "generated-v000922",
+          "src": "images/list19/v000922.webp",
+          "alt": "accountable: be accountable for",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "471ba1612383780146da4cb9ae9ab89a619bddc38415b5a8463514ca351592e8"
+    },
+    {
+      "word": "impugn",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ɪmˈpjuːn/",
+        "us": "/ɪmˈpjuːn/"
+      },
+      "meaning": "质疑；抨击",
+      "collocation": {
+        "en": "impugn someone's integrity",
+        "zh": "质疑某人的诚信"
+      },
+      "example": {
+        "en": "He rejected attempts to impugn his integrity.",
+        "zh": "他拒绝接受别人对自己诚信的质疑。"
+      },
+      "id": "v000923",
+      "images": [
+        {
+          "id": "generated-v000923",
+          "src": "images/list19/v000923.webp",
+          "alt": "impugn: impugn someone's integrity",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "067ada3c2a017e85d7c52b85cf1829e2742b8ad359ebdd0ae261bc0d64e9a9b9"
+    },
+    {
+      "word": "altitude",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈæltɪtjuːd/",
+        "us": "/ˈæltɪtuːd/"
+      },
+      "meaning": "海拔；高度",
+      "collocation": {
+        "en": "at high altitude",
+        "zh": "在高海拔地区"
+      },
+      "example": {
+        "en": "The air is thinner at high altitude.",
+        "zh": "高海拔地区的空气比较稀薄。"
+      },
+      "id": "v000924",
+      "images": [
+        {
+          "id": "generated-v000924",
+          "src": "images/list19/v000924.webp",
+          "alt": "altitude: at high altitude",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "4ad1407930d22de3abfdd2fc2032661d1e7c91e721d64d2941bd466e41d0ae4a"
+    },
+    {
+      "word": "amenity",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/əˈmiːnəti/",
+        "us": "/əˈmenəti/"
+      },
+      "meaning": "便利设施；生活设施",
+      "collocation": {
+        "en": "local amenities",
+        "zh": "当地便利设施"
+      },
+      "example": {
+        "en": "The neighborhood has many local amenities.",
+        "zh": "这个社区附近有很多生活便利设施。"
+      },
+      "id": "v000925",
+      "images": [
+        {
+          "id": "generated-v000925",
+          "src": "images/list19/v000925.webp",
+          "alt": "amenity: local amenities",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "96cfb9e115572617412b026fa7c98955e44cb90f616c348ce114c8f1f66d2266"
+    },
+    {
+      "word": "appall",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/əˈpɔːl/",
+        "us": "/əˈpɔːl/"
+      },
+      "meaning": "使震惊；使厌恶",
+      "collocation": {
+        "en": "be appalled by",
+        "zh": "对……感到震惊"
+      },
+      "example": {
+        "en": "Everyone was appalled by the wasteful behavior.",
+        "zh": "大家都对这种浪费行为感到震惊。"
+      },
+      "id": "v000926",
+      "images": [
+        {
+          "id": "generated-v000926",
+          "src": "images/list19/v000926.webp",
+          "alt": "appall: be appalled by",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "f774e568082ea728a875b63480012610e6f787f1b2e824fc9f6ff6352ec18923"
+    },
+    {
+      "word": "ascent",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/əˈsent/",
+        "us": "/əˈsent/"
+      },
+      "meaning": "上升；攀登",
+      "collocation": {
+        "en": "make an ascent",
+        "zh": "进行攀登"
+      },
+      "example": {
+        "en": "They began their ascent early in the morning.",
+        "zh": "他们清晨开始登山。"
+      },
+      "id": "v000927",
+      "images": [
+        {
+          "id": "generated-v000927",
+          "src": "images/list19/v000927.webp",
+          "alt": "ascent: make an ascent",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "4ecd21d7c1931586ca73c08374fa4adfa7492bccf0fda343c01385ab69548f12"
+    },
+    {
+      "word": "assuage",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/əˈsweɪdʒ/",
+        "us": "/əˈsweɪdʒ/"
+      },
+      "meaning": "缓和；减轻",
+      "collocation": {
+        "en": "assuage fears",
+        "zh": "缓解恐惧"
+      },
+      "example": {
+        "en": "The company issued a statement to assuage customers' fears.",
+        "zh": "公司发布声明以缓解客户的担忧。"
+      },
+      "id": "v000928",
+      "images": [
+        {
+          "id": "generated-v000928",
+          "src": "images/list19/v000928.webp",
+          "alt": "assuage: assuage fears",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "60e7fbce7f50b868b0b184b7023c00b68aa83bb058e6406327481a76358624b1"
+    },
+    {
+      "word": "atrocity",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/əˈtrɒsəti/",
+        "us": "/əˈtrɑːsəti/"
+      },
+      "meaning": "暴行；残暴行为",
+      "collocation": {
+        "en": "commit an atrocity",
+        "zh": "犯下暴行"
+      },
+      "example": {
+        "en": "Investigators documented atrocities committed during the war.",
+        "zh": "调查人员记录了战争期间发生的暴行。"
+      },
+      "id": "v000929",
+      "images": [
+        {
+          "id": "generated-v000929",
+          "src": "images/list19/v000929.webp",
+          "alt": "atrocity: commit an atrocity",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "17c9c9dede5e375f4e0bd21a1e3ae8d73e31f84996649be25d0874c756163f3a"
+    },
+    {
+      "word": "authenticate",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ɔːˈθentɪkeɪt/",
+        "us": "/ɔːˈθentɪkeɪt/"
+      },
+      "meaning": "验证；鉴定真伪",
+      "collocation": {
+        "en": "authenticate a user",
+        "zh": "验证用户身份"
+      },
+      "example": {
+        "en": "The system requires two-factor authentication to authenticate users.",
+        "zh": "系统要求使用双因素认证来验证用户。"
+      },
+      "id": "v000930",
+      "images": [
+        {
+          "id": "generated-v000930",
+          "src": "images/list19/v000930.webp",
+          "alt": "authenticate: authenticate a user",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "8128bf920fe73b38acdec7070d3ff5659c3109ce6781c8f53a935c0b9a200b91"
+    },
+    {
+      "word": "backlash",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈbæklæʃ/",
+        "us": "/ˈbæklæʃ/"
+      },
+      "meaning": "强烈反对；反弹",
+      "collocation": {
+        "en": "face a backlash",
+        "zh": "遭遇强烈反弹"
+      },
+      "example": {
+        "en": "The new policy faced a strong public backlash.",
+        "zh": "新政策引发了公众的强烈反弹。"
+      },
+      "id": "v000931",
+      "images": [
+        {
+          "id": "generated-v000931",
+          "src": "images/list19/v000931.webp",
+          "alt": "backlash: face a backlash",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "d97338a1c38323b4b22f330588319cc57517e75bbf88fa5c57fc3a7080e4c705"
+    },
+    {
+      "word": "balk",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/bɔːk/",
+        "us": "/bɔːk/"
+      },
+      "meaning": "犹豫；拒绝",
+      "collocation": {
+        "en": "balk at",
+        "zh": "对……犹豫/拒绝"
+      },
+      "example": {
+        "en": "Customers balked at the high price.",
+        "zh": "客户对高昂的价格望而却步。"
+      },
+      "id": "v000932",
+      "images": [
+        {
+          "id": "generated-v000932",
+          "src": "images/list19/v000932.webp",
+          "alt": "balk: balk at",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "63bc5d69d00828e7b6dac709ffeb352afa58c966edc03a2ff7bebd0326854623"
+    },
+    {
+      "word": "bemuse",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/bɪˈmjuːz/",
+        "us": "/bɪˈmjuːz/"
+      },
+      "meaning": "使困惑；使发呆",
+      "collocation": {
+        "en": "be bemused by",
+        "zh": "对……感到困惑"
+      },
+      "example": {
+        "en": "I was bemused by the complicated instructions.",
+        "zh": "我被这份复杂的说明弄糊涂了。"
+      },
+      "id": "v000933",
+      "images": [
+        {
+          "id": "generated-v000933",
+          "src": "images/list19/v000933.webp",
+          "alt": "bemuse: be bemused by",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "933bf228d8c7e84b6a278846f625bac20f4d56a81ab410a0eedfb925afea98aa"
+    },
+    {
+      "word": "bid",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/bɪd/",
+        "us": "/bɪd/"
+      },
+      "meaning": "出价；投标",
+      "collocation": {
+        "en": "submit a bid",
+        "zh": "提交投标"
+      },
+      "example": {
+        "en": "Three companies submitted bids for the project.",
+        "zh": "三家公司提交了项目投标。"
+      },
+      "id": "v000934",
+      "images": [
+        {
+          "id": "generated-v000934",
+          "src": "images/list19/v000934.webp",
+          "alt": "bid: submit a bid",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "25bb123bb57f1d9f8a30bddee48500ed0cfd4db61cde2b2b0407fbb2c6d1cd8d"
+    },
+    {
+      "word": "bid",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/bɪd/",
+        "us": "/bɪd/"
+      },
+      "meaning": "出价；投标",
+      "collocation": {
+        "en": "bid for",
+        "zh": "竞标……"
+      },
+      "example": {
+        "en": "Several companies are bidding for the contract.",
+        "zh": "多家公司正在竞标这份合同。"
+      },
+      "id": "v000935",
+      "images": [
+        {
+          "id": "generated-v000935",
+          "src": "images/list19/v000935.webp",
+          "alt": "bid: bid for",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "a2e0f31afa2cd8e69f4598447f9ddf9c786fd161b4cbb19d5b0f8388907fc8aa"
+    },
+    {
+      "word": "bid",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/bɪd/",
+        "us": "/bɪd/"
+      },
+      "meaning": "企图；努力",
+      "collocation": {
+        "en": "make a bid for",
+        "zh": "争取……"
+      },
+      "example": {
+        "en": "The company is making a bid for a larger market share.",
+        "zh": "这家公司正在努力扩大市场份额。"
+      },
+      "id": "v000936",
+      "images": [
+        {
+          "id": "generated-v000936",
+          "src": "images/list19/v000936.webp",
+          "alt": "bid: make a bid for",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0c9b27e0d157f5b6c2ee9a4389005330d6f770d9ca3f753df296f000442d16cd"
+    },
+    {
+      "word": "bionics",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/baɪˈɒnɪks/",
+        "us": "/baɪˈɑːnɪks/"
+      },
+      "meaning": "仿生学",
+      "collocation": {
+        "en": "bionics research",
+        "zh": "仿生学研究"
+      },
+      "example": {
+        "en": "The laboratory is conducting bionics research.",
+        "zh": "实验室正在开展仿生学研究。"
+      },
+      "id": "v000937",
+      "images": [
+        {
+          "id": "generated-v000937",
+          "src": "images/list19/v000937.webp",
+          "alt": "bionics: bionics research",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0f1a95807d270f9ee655d8599ba2eaf3654c95b90950c5171a1f6a5d69b82873"
+    },
+    {
+      "word": "bounce",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/baʊns/",
+        "us": "/baʊns/"
+      },
+      "meaning": "弹起；反弹",
+      "collocation": {
+        "en": "bounce back",
+        "zh": "反弹；恢复"
+      },
+      "example": {
+        "en": "The market bounced back quickly after the sharp decline.",
+        "zh": "市场在大幅下跌后迅速反弹。"
+      },
+      "id": "v000938",
+      "images": [
+        {
+          "id": "generated-v000938",
+          "src": "images/list19/v000938.webp",
+          "alt": "bounce: bounce back",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "92eeea578293baa5bb83f97334326b3b184f88ca62767927357d263f6efa7814"
+    },
+    {
+      "word": "bounce",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/baʊns/",
+        "us": "/baʊns/"
+      },
+      "meaning": "弹跳；反弹",
+      "collocation": {
+        "en": "a bounce in prices",
+        "zh": "价格反弹"
+      },
+      "example": {
+        "en": "There was a brief bounce in prices this week.",
+        "zh": "本周出现了短暂的价格反弹。"
+      },
+      "id": "v000939",
+      "images": [
+        {
+          "id": "generated-v000939",
+          "src": "images/list19/v000939.webp",
+          "alt": "bounce: a bounce in prices",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6ad5edb830a48eb0e83af1395140c912535cabe9ba502b7b5f7a9657af8271d5"
+    },
+    {
+      "word": "bronchitis",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/brɒŋˈkaɪtɪs/",
+        "us": "/brɑːŋˈkaɪtɪs/"
+      },
+      "meaning": "支气管炎",
+      "collocation": {
+        "en": "acute bronchitis",
+        "zh": "急性支气管炎"
+      },
+      "example": {
+        "en": "The doctor diagnosed him with acute bronchitis.",
+        "zh": "医生诊断他患有急性支气管炎。"
+      },
+      "id": "v000940",
+      "images": [
+        {
+          "id": "generated-v000940",
+          "src": "images/list19/v000940.webp",
+          "alt": "bronchitis: acute bronchitis",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "b13beabd6f5564ce8e105b5ac18e5be144d3499a3dd6f2676b333802c05c1c42"
+    },
+    {
+      "word": "brutal",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈbruːtl/",
+        "us": "/ˈbruːtl/"
+      },
+      "meaning": "残酷的；严酷的",
+      "collocation": {
+        "en": "brutal attack",
+        "zh": "残暴袭击"
+      },
+      "example": {
+        "en": "Police are investigating the brutal attack.",
+        "zh": "警方正在调查这起残暴袭击。"
+      },
+      "id": "v000941",
+      "images": [
+        {
+          "id": "generated-v000941",
+          "src": "images/list19/v000941.webp",
+          "alt": "brutal: brutal attack",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0b54ec89be9241c4e8e1fb2770acbed1f2375efd2ca74249aecd3d5f60a3f114"
+    },
+    {
+      "word": "brutal",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/ˈbruːtl/",
+        "us": "/ˈbruːtl/"
+      },
+      "meaning": "非常艰难的；严酷的",
+      "collocation": {
+        "en": "brutal schedule",
+        "zh": "极其紧张的日程"
+      },
+      "example": {
+        "en": "The team went through a brutal project schedule.",
+        "zh": "团队经历了一个极其紧张的项目周期。"
+      },
+      "id": "v000942",
+      "images": [
+        {
+          "id": "generated-v000942",
+          "src": "images/list19/v000942.webp",
+          "alt": "brutal: brutal schedule",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0fb4ff4ebc3bbcc6322c5e3e31d26dc947f0ac0eadd990a2292167e823d1e045"
+    },
+    {
+      "word": "cholesterol",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/kəˈlestərɒl/",
+        "us": "/kəˈlestərɔːl/"
+      },
+      "meaning": "胆固醇",
+      "collocation": {
+        "en": "high cholesterol",
+        "zh": "高胆固醇"
+      },
+      "example": {
+        "en": "The doctor advised him to control his cholesterol level.",
+        "zh": "医生建议他控制胆固醇水平。"
+      },
+      "id": "v000943",
+      "images": [
+        {
+          "id": "generated-v000943",
+          "src": "images/list19/v000943.webp",
+          "alt": "cholesterol: high cholesterol",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "9f6b1e5154d57481f0c9ba58ac8ff3db15df6a0bab84b76716148e645592012e"
+    },
+    {
+      "word": "chuck",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/tʃʌk/",
+        "us": "/tʃʌk/"
+      },
+      "meaning": "扔；抛",
+      "collocation": {
+        "en": "chuck something away",
+        "zh": "把某物扔掉"
+      },
+      "example": {
+        "en": "Do not chuck these documents away.",
+        "zh": "别把这些文件直接扔掉。"
+      },
+      "id": "v000944",
+      "images": [
+        {
+          "id": "generated-v000944",
+          "src": "images/list19/v000944.webp",
+          "alt": "chuck: chuck something away",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "6a64e1f84d10f39a7be0f0da547f3fa3380d790ba30c0a844aa32c2d5957914c"
+    },
+    {
+      "word": "chuck",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/tʃʌk/",
+        "us": "/tʃʌk/"
+      },
+      "meaning": "放弃；辞掉（非正式）",
+      "collocation": {
+        "en": "chuck in a job",
+        "zh": "辞掉工作"
+      },
+      "example": {
+        "en": "He chucked in his job and went traveling.",
+        "zh": "他突然辞掉了工作去旅行。"
+      },
+      "id": "v000945",
+      "images": [
+        {
+          "id": "generated-v000945",
+          "src": "images/list19/v000945.webp",
+          "alt": "chuck: chuck in a job",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "35882850d75a9c92a2079d5c30ebef764e513207dfc907e34bfddea67e69ca26"
+    },
+    {
+      "word": "clientele",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˌkliːɒnˈtel/",
+        "us": "/ˌkliːənˈtel/"
+      },
+      "meaning": "客户群；顾客群",
+      "collocation": {
+        "en": "wealthy clientele",
+        "zh": "富裕客户群"
+      },
+      "example": {
+        "en": "The restaurant has a stable and wealthy clientele.",
+        "zh": "这家餐厅拥有稳定的高端客户群。"
+      },
+      "id": "v000946",
+      "images": [
+        {
+          "id": "generated-v000946",
+          "src": "images/list19/v000946.webp",
+          "alt": "clientele: wealthy clientele",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "299d02fccaa09c2773bd554787f4a7faa6b3d364bbffd3d8828c7d3352727a64"
+    },
+    {
+      "word": "coalition",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˌkəʊəˈlɪʃn/",
+        "us": "/ˌkoʊəˈlɪʃn/"
+      },
+      "meaning": "联盟；联合政府",
+      "collocation": {
+        "en": "form a coalition",
+        "zh": "组成联盟"
+      },
+      "example": {
+        "en": "Several parties formed a coalition government.",
+        "zh": "几个政党组建了联合政府。"
+      },
+      "id": "v000947",
+      "images": [
+        {
+          "id": "generated-v000947",
+          "src": "images/list19/v000947.webp",
+          "alt": "coalition: form a coalition",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "ef7fbf77fe0660c06697ed0ac44522bebbab1eaca5d4317d672984d27d62a71a"
+    },
+    {
+      "word": "cobble",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ˈkɒbl/",
+        "us": "/ˈkɑːbl/"
+      },
+      "meaning": "匆忙拼凑",
+      "collocation": {
+        "en": "cobble together",
+        "zh": "匆忙拼凑起来"
+      },
+      "example": {
+        "en": "The team cobbled together a temporary solution.",
+        "zh": "团队临时拼凑了一个解决方案。"
+      },
+      "id": "v000948",
+      "images": [
+        {
+          "id": "generated-v000948",
+          "src": "images/list19/v000948.webp",
+          "alt": "cobble: cobble together",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "c6e0c64f5da8f9c711a8ecc56a4ad2df23773d257e363f8501fb8cb9ea2c2da9"
+    },
+    {
+      "word": "cobble",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈkɒbl/",
+        "us": "/ˈkɑːbl/"
+      },
+      "meaning": "鹅卵石",
+      "collocation": {
+        "en": "cobblestone street",
+        "zh": "鹅卵石街道"
+      },
+      "example": {
+        "en": "The old town has many cobblestone streets.",
+        "zh": "老城区有很多鹅卵石街道。"
+      },
+      "id": "v000949",
+      "images": [
+        {
+          "id": "generated-v000949",
+          "src": "images/list19/v000949.webp",
+          "alt": "cobble: cobblestone street",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "d506ad5f559f7f80e033950b6b920e5a43d523a8d7f8d349ec158fc373ea24d3"
+    },
+    {
+      "word": "concord",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈkɒŋkɔːd/",
+        "us": "/ˈkɑːŋkɔːrd/"
+      },
+      "meaning": "和谐；一致",
+      "collocation": {
+        "en": "live in concord",
+        "zh": "和睦相处"
+      },
+      "example": {
+        "en": "The different groups have lived in concord for many years.",
+        "zh": "不同群体长期和睦相处。"
+      },
+      "id": "v000950",
+      "images": [
+        {
+          "id": "generated-v000950",
+          "src": "images/list19/v000950.webp",
+          "alt": "concord: live in concord",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "74301c4381c529a9fdfe98caca4494e51b2fb673bca0a054b52ad7267790cdfb"
+    }
+  ]
+}

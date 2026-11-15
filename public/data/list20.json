@@ -1,0 +1,511 @@
+{
+  "id": "list20",
+  "title": "List 20",
+  "description": "TOEIC Vocabulary",
+  "items": [
+    {
+      "word": "discord",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈdɪskɔːd/",
+        "us": "/ˈdɪskɔːrd/"
+      },
+      "meaning": "不和；意见分歧",
+      "collocation": {
+        "en": "sow discord",
+        "zh": "挑起不和"
+      },
+      "example": {
+        "en": "False information can sow discord in society.",
+        "zh": "虚假信息可能在社会中制造不和。"
+      },
+      "id": "v000951",
+      "images": [
+        {
+          "id": "generated-v000951",
+          "src": "images/list20/v000951.webp",
+          "alt": "discord: sow discord",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "7a0464eee39eefb19e4bbea1aef9681e9bff441e4cba866eafd4c5b589a1ee24"
+    },
+    {
+      "word": "confide",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/kənˈfaɪd/",
+        "us": "/kənˈfaɪd/"
+      },
+      "meaning": "吐露；倾诉",
+      "collocation": {
+        "en": "confide in",
+        "zh": "向……倾诉"
+      },
+      "example": {
+        "en": "She only confides in her closest friends.",
+        "zh": "她只愿意向最亲近的朋友倾诉。"
+      },
+      "id": "v000952",
+      "images": [
+        {
+          "id": "generated-v000952",
+          "src": "images/list20/v000952.webp",
+          "alt": "confide: confide in",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "24c12cdc08ddbc30d95d56ab3df450241ddbb19de6410126aef8c69a1eecaba0"
+    },
+    {
+      "word": "conglomerate",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/kənˈɡlɒmərət/",
+        "us": "/kənˈɡlɑːmərət/"
+      },
+      "meaning": "企业集团；联合大公司",
+      "collocation": {
+        "en": "media conglomerate",
+        "zh": "媒体集团"
+      },
+      "example": {
+        "en": "The media conglomerate owns several television stations.",
+        "zh": "这家媒体集团拥有多家电视台。"
+      },
+      "id": "v000953",
+      "images": [
+        {
+          "id": "generated-v000953",
+          "src": "images/list20/v000953.webp",
+          "alt": "conglomerate: media conglomerate",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "1d2a7c010481760d109c182340d39caef473d7ebb26f56315f6313c0e6d1be1a"
+    },
+    {
+      "word": "conglomerate",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/kənˈɡlɒmərət/",
+        "us": "/kənˈɡlɑːmərət/"
+      },
+      "meaning": "混合聚集的",
+      "collocation": {
+        "en": "conglomerate structure",
+        "zh": "混合聚合结构"
+      },
+      "example": {
+        "en": "The rock has a complex conglomerate structure.",
+        "zh": "这种岩石具有复杂的聚合结构。"
+      },
+      "id": "v000954",
+      "images": [
+        {
+          "id": "generated-v000954",
+          "src": "images/list20/v000954.webp",
+          "alt": "conglomerate: conglomerate structure",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "2d2b0aa7c61e3feceef5fd6f004a62de1861bbd6541d54b137f320ce16364104"
+    },
+    {
+      "word": "contentious",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/kənˈtenʃəs/",
+        "us": "/kənˈtenʃəs/"
+      },
+      "meaning": "有争议的；容易引发争论的",
+      "collocation": {
+        "en": "contentious issue",
+        "zh": "有争议的问题"
+      },
+      "example": {
+        "en": "Data privacy remains a contentious issue.",
+        "zh": "数据隐私仍然是一个有争议的问题。"
+      },
+      "id": "v000955",
+      "images": [
+        {
+          "id": "generated-v000955",
+          "src": "images/list20/v000955.webp",
+          "alt": "contentious: contentious issue",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "8559acd16ffc67a06940d2d0f54eb063bdb5fd3cf7169fb6ff558f28482bbb1f"
+    },
+    {
+      "word": "Darwinism",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˈdɑːwɪnɪzəm/",
+        "us": "/ˈdɑːrwɪnɪzəm/"
+      },
+      "meaning": "达尔文主义；进化论学说",
+      "collocation": {
+        "en": "social Darwinism",
+        "zh": "社会达尔文主义"
+      },
+      "example": {
+        "en": "The course discusses Darwinism and its historical influence.",
+        "zh": "课程讨论了达尔文主义及其历史影响。"
+      },
+      "id": "v000956",
+      "images": [
+        {
+          "id": "generated-v000956",
+          "src": "images/list20/v000956.webp",
+          "alt": "Darwinism: social Darwinism",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "905ec21d9acc3c1cf8b4354d6515180793f08d1adb70bc7cdf9b481e8a4413b1"
+    },
+    {
+      "word": "diarrhea",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/ˌdaɪəˈrɪə/",
+        "us": "/ˌdaɪəˈriːə/"
+      },
+      "meaning": "腹泻",
+      "collocation": {
+        "en": "suffer from diarrhea",
+        "zh": "患腹泻"
+      },
+      "example": {
+        "en": "He suffered from diarrhea during the trip.",
+        "zh": "他旅行期间出现了腹泻症状。"
+      },
+      "id": "v000957",
+      "images": [
+        {
+          "id": "generated-v000957",
+          "src": "images/list20/v000957.webp",
+          "alt": "diarrhea: suffer from diarrhea",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "c8dd80719a10270d5b912bb6697627931c89f04c4b639d534e92c2c519d9caa5"
+    },
+    {
+      "word": "distract",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/dɪˈstrækt/",
+        "us": "/dɪˈstrækt/"
+      },
+      "meaning": "使分心",
+      "collocation": {
+        "en": "distract someone from",
+        "zh": "使某人从……分心"
+      },
+      "example": {
+        "en": "Phone notifications often distract me from my work.",
+        "zh": "手机通知经常让我工作时分心。"
+      },
+      "id": "v000958",
+      "images": [
+        {
+          "id": "generated-v000958",
+          "src": "images/list20/v000958.webp",
+          "alt": "distract: distract someone from",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "fab51fa1045cc6cf82e1964d4982c53242d6d65ed446f0fcc39da030609e680e"
+    },
+    {
+      "word": "diverge",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/daɪˈvɜːdʒ/",
+        "us": "/daɪˈvɜːrdʒ/"
+      },
+      "meaning": "分岔；偏离",
+      "collocation": {
+        "en": "diverge from",
+        "zh": "偏离……"
+      },
+      "example": {
+        "en": "The actual results began to diverge from the original forecast.",
+        "zh": "实际结果开始偏离最初预测。"
+      },
+      "id": "v000959",
+      "images": [
+        {
+          "id": "generated-v000959",
+          "src": "images/list20/v000959.webp",
+          "alt": "diverge: diverge from",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "813354840e8de499d1642960a7d0ea8552bdd1bc4026415243f6c73777332746"
+    },
+    {
+      "word": "divine",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/dɪˈvaɪn/",
+        "us": "/dɪˈvaɪn/"
+      },
+      "meaning": "神圣的；神的",
+      "collocation": {
+        "en": "divine intervention",
+        "zh": "神的干预"
+      },
+      "example": {
+        "en": "Ancient people often attributed natural events to divine intervention.",
+        "zh": "古代人常把自然现象归因于神的干预。"
+      },
+      "id": "v000960",
+      "images": [
+        {
+          "id": "generated-v000960",
+          "src": "images/list20/v000960.webp",
+          "alt": "divine: divine intervention",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "3736c04ec902588505bf957088df56aebb3739f5d1fb639a16d6e466be249fbd"
+    },
+    {
+      "word": "divine",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/dɪˈvaɪn/",
+        "us": "/dɪˈvaɪn/"
+      },
+      "meaning": "推测；洞察",
+      "collocation": {
+        "en": "divine someone's intentions",
+        "zh": "猜出某人的意图"
+      },
+      "example": {
+        "en": "It was difficult to divine his true intentions.",
+        "zh": "很难猜出他真正的意图。"
+      },
+      "id": "v000961",
+      "images": [
+        {
+          "id": "generated-v000961",
+          "src": "images/list20/v000961.webp",
+          "alt": "divine: divine someone's intentions",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "478466097c70ee98e6a3023b67ba2919340b17d8c2c942412a96d96ca41b5311"
+    },
+    {
+      "word": "elite",
+      "partOfSpeech": "n.",
+      "ipa": {
+        "uk": "/eɪˈliːt/",
+        "us": "/eɪˈliːt/"
+      },
+      "meaning": "精英；精英阶层",
+      "collocation": {
+        "en": "political elite",
+        "zh": "政治精英"
+      },
+      "example": {
+        "en": "The reform sparked debate among the political elite.",
+        "zh": "这项改革引发了政治精英之间的争论。"
+      },
+      "id": "v000962",
+      "images": [
+        {
+          "id": "generated-v000962",
+          "src": "images/list20/v000962.webp",
+          "alt": "elite: political elite",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "30b25163d79debd62caee0604f87574bf3cc424f1a34ea65593dd0efa34c8d49"
+    },
+    {
+      "word": "elite",
+      "partOfSpeech": "adj.",
+      "ipa": {
+        "uk": "/eɪˈliːt/",
+        "us": "/eɪˈliːt/"
+      },
+      "meaning": "精英的；顶尖的",
+      "collocation": {
+        "en": "elite athlete",
+        "zh": "顶尖运动员"
+      },
+      "example": {
+        "en": "The program is designed for elite athletes.",
+        "zh": "这项计划面向顶尖运动员。"
+      },
+      "id": "v000963",
+      "images": [
+        {
+          "id": "generated-v000963",
+          "src": "images/list20/v000963.webp",
+          "alt": "elite: elite athlete",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "0e9889098bab985d7fa91023357a958530811c720f6195adcbd2891a560bb4a1"
+    },
+    {
+      "word": "endanger",
+      "partOfSpeech": "v.",
+      "ipa": {
+        "uk": "/ɪnˈdeɪndʒə(r)/",
+        "us": "/ɪnˈdeɪndʒər/"
+      },
+      "meaning": "危及；使处于危险",
+      "collocation": {
+        "en": "endanger public safety",
+        "zh": "危及公共安全"
+      },
+      "example": {
+        "en": "Unsafe construction practices may endanger public safety.",
+        "zh": "违规施工可能危及公共安全。"
+      },
+      "id": "v000964",
+      "images": [
+        {
+          "id": "generated-v000964",
+          "src": "images/list20/v000964.webp",
+          "alt": "endanger: endanger public safety",
+          "widthPercent": 100,
+          "height": 300,
+          "heightMode": "auto",
+          "aspectRatio": "original",
+          "objectFit": "contain",
+          "objectPosition": "center",
+          "rotation": 0,
+          "zoom": 1
+        }
+      ],
+      "tags": [],
+      "notes": "",
+      "sourceKey": "833a8ece726bea5732a9d5a5941a779cc2a3b4d102302c70721265fc6f58d481"
+    }
+  ]
+}

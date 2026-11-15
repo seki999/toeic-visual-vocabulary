@@ -1,6 +1,6 @@
 import { test, expect } from "@playwright/test";
 
-test("appended vocabulary fills Lists 13 to 17 and continues into List 18 with images", async ({
+test("appended vocabulary fills Lists 13 to 19 and continues into List 20 with images", async ({
   page,
 }) => {
   await page.goto("/");
@@ -22,7 +22,9 @@ test("appended vocabulary fills Lists 13 to 17 and continues into List 18 with i
     ["List 15", 50, "approbation", "censure"],
     ["List 16", 50, "chemotherapy", "dire"],
     ["List 17", 50, "disruption", "nostalgia"],
-    ["List 18", 48, "obfuscate", "spillover"],
+    ["List 18", 50, "obfuscate", "strip"],
+    ["List 19", 50, "subside", "concord"],
+    ["List 20", 14, "discord", "endanger"],
   ] as const) {
     await page.getByRole("button", { name: id, exact: false }).click();
     await expect(page.locator(".card")).toHaveCount(count);
