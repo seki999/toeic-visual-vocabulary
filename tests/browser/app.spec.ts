@@ -1,5 +1,72 @@
 import { test, expect } from "@playwright/test";
 
+test("continuous list range advances, loops, pauses and stops", async ({
+  page,
+}) => {
+  await page.route("**/data/list*.json", async (route) => {
+    const response = await route.fetch();
+    const list = await response.json();
+    list.items = list.items.slice(0, 1);
+    await route.fulfill({ response, json: list });
+  });
+  await page.addInitScript(() => {
+    let pending: SpeechSynthesisUtterance | undefined;
+    (window as any).__finishSpeech = () =>
+      pending?.onend?.({} as SpeechSynthesisEvent);
+    Object.defineProperty(window, "speechSynthesis", {
+      value: {
+        getVoices: () => [],
+        addEventListener: () => {},
+        removeEventListener: () => {},
+        cancel: () => {
+          pending = undefined;
+        },
+        pause: () => {},
+        resume: () => {},
+        speak: (u: SpeechSynthesisUtterance) => {
+          pending = u;
+        },
+      },
+    });
+  });
+  await page.goto("/");
+  await expect(page.locator(".card")).toHaveCount(1);
+  await page.getByRole("button", { name: "朗读设置", exact: true }).click();
+  await page.getByRole("button", { name: "只读单词", exact: true }).click();
+  await page.getByLabel("字段间隔 (毫秒)").fill("0");
+  await page.getByLabel("词条间隔 (毫秒)").fill("0");
+  await page.getByLabel("连续播放多个 List").check();
+  await page.getByLabel("结束 List", { exact: true }).selectOption("list03");
+  await page.getByRole("button", { name: "播放", exact: true }).click();
+  for (const title of ["List 02", "List 03"]) {
+    await page.evaluate(() => (window as any).__finishSpeech());
+    await expect(page.locator("h1")).toContainText(title);
+    await expect(
+      page.getByRole("button", { name: "暂停", exact: true }),
+    ).toBeVisible();
+  }
+  await page.getByRole("button", { name: "暂停", exact: true }).click();
+  await expect(
+    page.getByRole("button", { name: "恢复播放", exact: true }),
+  ).toBeVisible();
+  await page.getByRole("button", { name: "恢复播放", exact: true }).click();
+  await page.evaluate(() => (window as any).__finishSpeech());
+  await expect(page.getByRole("status")).toHaveText("已停止");
+  await page.getByLabel("循环播放", { exact: true }).check();
+  await page.getByRole("button", { name: "播放", exact: true }).click();
+  await page.evaluate(() => (window as any).__finishSpeech());
+  await expect(page.locator("h1")).toContainText("List 01");
+  await page.getByRole("button", { name: "停止", exact: true }).click();
+  await page.evaluate(() => (window as any).__finishSpeech());
+  await expect(page.getByRole("status")).toHaveText("已停止");
+  await page.reload();
+  await page.getByRole("button", { name: "朗读设置", exact: true }).click();
+  await expect(page.getByLabel("连续播放多个 List")).toBeChecked();
+  await expect(page.getByLabel("结束 List", { exact: true })).toHaveValue(
+    "list03",
+  );
+});
+
 test("appended vocabulary fills Lists 13 to 19 and continues into List 20 with images", async ({
   page,
 }) => {

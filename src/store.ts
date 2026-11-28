@@ -27,6 +27,9 @@ export interface Settings {
   itemGap: number;
   loop: boolean;
   currentOnly: boolean;
+  continuousLists: boolean;
+  startList: string;
+  endList: string;
   autoScroll: boolean;
   scrollPosition: ScrollLogicalPosition;
   pauseFollow: boolean;
@@ -67,6 +70,9 @@ export const defaults: Settings = {
   itemGap: 500,
   loop: false,
   currentOnly: false,
+  continuousLists: false,
+  startList: "list01",
+  endList: "list03",
   autoScroll: true,
   scrollPosition: "center",
   pauseFollow: true,
@@ -95,7 +101,7 @@ export const useStore = create<{
     }),
     {
       name: "toeic-settings-v1",
-      version: 5,
+      version: 6,
       // Upgrade the former default without replacing a custom reading order.
       migrate: (persisted, version) => {
         const state = persisted as { settings?: Partial<Settings> };

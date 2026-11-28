@@ -235,6 +235,14 @@ function Reader() {
   const refs = useRef<Record<string, HTMLElement | null>>({});
   const addingImages = useRef(new Set<string>());
   const player = useRef<SpeechPlayer | null>(null);
+  const playbackQueue = useRef<{ listId: string; index: number; word: Word }[]>(
+    [],
+  );
+  const automaticList = useRef<string | null>(null);
+  const playbackNavigate = useRef(navigate);
+  useEffect(() => {
+    playbackNavigate.current = navigate;
+  }, [navigate]);
   const list = lists.find((l) => l.id === listId);
   const index = Math.min(
     positions[listId] ?? 0,
@@ -301,7 +309,16 @@ function Reader() {
     player.current = new SpeechPlayer(
       synth,
       setStatus,
-      (n) => setPosition(useStore.getState().listId, n),
+      (n) => {
+        const entry = playbackQueue.current[n];
+        if (!entry) return;
+        setPosition(entry.listId, entry.index);
+        if (entry.listId !== useStore.getState().listId) {
+          automaticList.current = entry.listId;
+          useStore.getState().setList(entry.listId);
+          playbackNavigate.current(`/list/${entry.listId}`);
+        }
+      },
       setError,
     );
     return () => {
@@ -320,7 +337,9 @@ function Reader() {
         key !== "zhRate" &&
         previous.settings[key] !== c[key],
     );
-    if (previous.listId !== listId || changedOtherSettings) {
+    const automatic = automaticList.current === listId;
+    automaticList.current = null;
+    if ((previous.listId !== listId && !automatic) || changedOtherSettings) {
       player.current?.stop();
     }
     previousPlaybackSettings.current = { listId, settings: c };
@@ -484,7 +503,42 @@ function Reader() {
   });
   function play(n = index) {
     setFollowing(true);
-    player.current?.play(merged, n, c);
+    let selectedLists = list ? [list] : [];
+    if (c.continuousLists && !c.currentOnly) {
+      const start = lists.findIndex((entry) => entry.id === c.startList);
+      const end = lists.findIndex((entry) => entry.id === c.endList);
+      if (start < 0 || end < start) {
+        setError("请选择有效的连续播放起止 List。");
+        return;
+      }
+      selectedLists = lists.slice(start, end + 1);
+    }
+    playbackQueue.current = selectedLists.flatMap((entry) =>
+      entry.items.map((word, index) => {
+        const draft = drafts.find((item) => item.id === word.id);
+        return {
+          listId: entry.id,
+          index,
+          word: draft
+            ? {
+                ...draft,
+                images: draft.images.length ? draft.images : word.images,
+              }
+            : word,
+        };
+      }),
+    );
+    const start = Math.max(
+      0,
+      playbackQueue.current.findIndex(
+        (entry) => entry.listId === listId && entry.index === n,
+      ),
+    );
+    player.current?.play(
+      playbackQueue.current.map((entry) => entry.word),
+      start,
+      c,
+    );
     if (n === index && c.autoScroll && current) scrollToWord(current.id);
   }
   function jump(n: number) {
@@ -964,12 +1018,89 @@ function Reader() {
                   ))}
                 </div>
                 <div className="checks">
+                  <label>
+                    <input
+                      type="checkbox"
+                      checked={c.continuousLists}
+                      onChange={(e) =>
+                        set({
+                          continuousLists: e.target.checked,
+                          ...(e.target.checked ? { currentOnly: false } : {}),
+                        })
+                      }
+                    />
+                    连续播放多个 List
+                  </label>
+                </div>
+                {c.continuousLists && (
+                  <>
+                    <div className="settings-grid">
+                      <label>
+                        起始 List
+                        <select
+                          aria-label="起始 List"
+                          value={c.startList}
+                          onChange={(e) =>
+                            set({
+                              startList: e.target.value,
+                              endList:
+                                lists.findIndex(
+                                  (l) => l.id === e.target.value,
+                                ) > lists.findIndex((l) => l.id === c.endList)
+                                  ? e.target.value
+                                  : c.endList,
+                            })
+                          }
+                        >
+                          {lists.map((l) => (
+                            <option key={l.id} value={l.id}>
+                              {l.title}
+                            </option>
+                          ))}
+                        </select>
+                      </label>
+                      <label>
+                        结束 List
+                        <select
+                          aria-label="结束 List"
+                          value={c.endList}
+                          onChange={(e) => set({ endList: e.target.value })}
+                        >
+                          {lists
+                            .slice(
+                              Math.max(
+                                0,
+                                lists.findIndex((l) => l.id === c.startList),
+                              ),
+                            )
+                            .map((l) => (
+                              <option key={l.id} value={l.id}>
+                                {l.title}
+                              </option>
+                            ))}
+                        </select>
+                      </label>
+                    </div>
+                    <p className="hint">
+                      点击播放后从范围内的当前词汇继续，当前 List
+                      在范围外时从起始 List 开始。循环播放会重复整个范围。
+                    </p>
+                  </>
+                )}
+                <div className="checks">
                   {(["loop", "currentOnly", "wake"] as const).map((k) => (
                     <label key={k}>
                       <input
                         type="checkbox"
                         checked={c[k]}
-                        onChange={(e) => set({ [k]: e.target.checked })}
+                        onChange={(e) =>
+                          set({
+                            [k]: e.target.checked,
+                            ...(k === "currentOnly" && e.target.checked
+                              ? { continuousLists: false }
+                              : {}),
+                          })
+                        }
                       />
                       {
                         {
