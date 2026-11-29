@@ -33,7 +33,6 @@ import {
 } from "./types";
 import { useStore, type Settings } from "./store";
 import { SpeechPlayer, type Status } from "./speech";
-import StoryReview from "./story/StoryReview";
 import { ImageOverlayContent } from "./ImageOverlayContent";
 import { connectLocalEditor, saveLocalWord } from "./localEditor";
 import {
@@ -156,7 +155,6 @@ function Reader() {
       .catch((e) => setError(String(e)));
   }, []);
   const [status, setStatus] = useState<Status>("stopped");
-  const [storyActive, setStoryActive] = useState(false);
   const [panel, setPanel] = useState<"speech" | "display" | "edit" | null>(
     null,
   );
@@ -592,7 +590,7 @@ function Reader() {
     : [];
   return (
     <div
-      className={`app ${collapsed ? "collapsed" : ""} ${storyActive ? "story-active" : ""} ${autoHideControls && !controlsVisible ? "player-hidden" : ""} ${status !== "stopped" && c.mode === "image" && !editing && !panel && !query ? "image-focus" : ""}`}
+      className={`app ${collapsed ? "collapsed" : ""} ${autoHideControls && !controlsVisible ? "player-hidden" : ""} ${status !== "stopped" && c.mode === "image" && !editing && !panel && !query ? "image-focus" : ""}`}
       style={
         {
           "--reading-size": `${c.font}px`,
@@ -1877,15 +1875,7 @@ function Reader() {
             ))}
           </div>
         )}
-        {!query && list && (
-          <StoryReview
-            key={list.id}
-            listId={list.id}
-            words={list.items}
-            onStatus={(s) => setStoryActive(s === "playing" || s === "paused")}
-          />
-        )}
-        {!storyActive && !controlsVisible && autoHideControls && (
+        {!controlsVisible && autoHideControls && (
           <button
             className="restore-controls"
             aria-label="显示播放控制"
@@ -1896,7 +1886,7 @@ function Reader() {
         )}
         <div
           className="player-bar"
-          hidden={storyActive || (autoHideControls && !controlsVisible)}
+          hidden={autoHideControls && !controlsVisible}
           onPointerDown={() => setControlsActivity((n) => n + 1)}
           onFocusCapture={() => setControlsActivity((n) => n + 1)}
         >

@@ -29,13 +29,11 @@ jobs:
           python-version: '3.13'
           cache: pip
       - run: pip install -r requirements.txt
-      - name: Python data and story validation
+      - name: Python data validation
         run: |
           python scripts/test_import.py
           python scripts/test_append.py
           python scripts/validate_data.py
-          python scripts/test_story.py
-          pnpm story:validate
       - name: Typecheck lint unit test and production build
         run: pnpm typecheck && pnpm lint && pnpm test && pnpm build
       - uses: actions/configure-pages@v5
