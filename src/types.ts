@@ -65,6 +65,12 @@ export function fieldText(w: Word, f: Field): string {
 export function language(f: Field) {
   return f === "meaning" || f.endsWith(".zh") ? "zh-CN" : "en-US";
 }
+export function displayFieldText(w: Word, f: Field): string {
+  const text = fieldText(w, f);
+  return f === "meaning" && w.partOfSpeech.trim()
+    ? `${text.trimEnd()} ${w.partOfSpeech.trim()}`
+    : text;
+}
 export function asset(path: string, base = import.meta.env.BASE_URL) {
   return base + path.replace(/^\/+/, "");
 }

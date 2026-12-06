@@ -2,7 +2,14 @@ import { describe, it, expect, vi, beforeEach } from "vitest";
 import "fake-indexeddb/auto";
 import { SpeechPlayer } from "../src/speech";
 import { defaults } from "../src/store";
-import { asset, language, fieldText, type Word, type List } from "../src/types";
+import {
+  asset,
+  language,
+  fieldText,
+  displayFieldText,
+  type Word,
+  type List,
+} from "../src/types";
 import {
   saveWord,
   loadWords,
@@ -51,6 +58,14 @@ function mock() {
 }
 describe("speech state machine", () => {
   beforeEach(() => vi.useFakeTimers());
+  it("shows part of speech after meaning while speech reads only the meaning", () => {
+    expect(displayFieldText(word, "meaning")).toBe("戒除 v.");
+    expect(displayFieldText(word, "word")).toBe("abstain");
+    const m = mock();
+    m.player.play([word], 0, { ...defaults, order: ["meaning"] });
+    expect(m.spoken[0].text).toBe("戒除");
+    m.player.stop();
+  });
   it("uses ordered, separate English and Chinese utterances", () => {
     const m = mock();
     m.player.play([word], 0, { ...defaults, order: ["meaning", "word"] });

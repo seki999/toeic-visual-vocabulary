@@ -25,6 +25,7 @@ import {
   fields,
   labels,
   fieldText,
+  displayFieldText,
   type List,
   type Word,
   type Picture,
@@ -573,7 +574,7 @@ function Reader() {
     return (
       <div key={f} className={`field field-${f.replace(".", "-")}`}>
         {f !== "word" && <small>{labels[f]}</small>}
-        <span>{fieldText(w, f)}</span>
+        <span>{displayFieldText(w, f)}</span>
       </div>
     );
   }
@@ -1334,7 +1335,7 @@ function Reader() {
                   setQuery("");
                 }}
               >
-                <strong>{w.word}</strong> {w.meaning}
+                <strong>{w.word}</strong> {displayFieldText(w, "meaning")}
                 <small>{l.title}</small>
               </button>
             ))}
@@ -1367,9 +1368,7 @@ function Reader() {
                 <div className="card-top">
                   <span>{String(n + 1).padStart(2, "0")}</span>
                   <span>
-                    {index === n && status === "playing"
-                      ? "正在朗读"
-                      : w.partOfSpeech}
+                    {index === n && status === "playing" ? "正在朗读" : ""}
                   </span>
                   <button
                     aria-label={`朗读 ${w.word}`}
@@ -1386,10 +1385,7 @@ function Reader() {
                     <div className="word-content">
                       {c.visible.includes("word") && (
                         <>
-                          <h2>
-                            {w.word}
-                            <em>{w.partOfSpeech}</em>
-                          </h2>
+                          <h2>{w.word}</h2>
                           <div className="ipa">
                             UK {w.ipa.uk} <span>US {w.ipa.us}</span>
                           </div>
@@ -1848,7 +1844,7 @@ function Reader() {
                           )}
                           {c.mode === "image" && revealed.has(w.id) && (
                             <p>
-                              {w.word} · {w.meaning}
+                              {w.word} · {displayFieldText(w, "meaning")}
                               <br />
                               {w.example.en}
                             </p>

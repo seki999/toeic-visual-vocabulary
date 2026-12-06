@@ -1,4 +1,4 @@
-import { fieldText, type Field, type Word } from "./types";
+import { displayFieldText, type Field, type Word } from "./types";
 
 const rows: Field[][] = [
   ["word", "meaning"],
@@ -34,7 +34,7 @@ export function ImageOverlayContent({
               </span>
             )}
             {selected.includes(field) && (
-              <span data-field={field}>{fieldText(word, field)}</span>
+              <span data-field={field}>{displayFieldText(word, field)}</span>
             )}
           </span>
         ))}
