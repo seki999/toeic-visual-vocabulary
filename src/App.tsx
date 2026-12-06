@@ -574,8 +574,24 @@ function Reader() {
     return (
       <div key={f} className={`field field-${f.replace(".", "-")}`}>
         {f !== "word" && <small>{labels[f]}</small>}
-        <span>{displayFieldText(w, f)}</span>
+        <span>{displayText(w, f)}</span>
       </div>
+    );
+  }
+  function displayText(w: Word, f: Field) {
+    const owner = lists.find((entry) =>
+      entry.items.some((item) => item.id === w.id),
+    );
+    return displayFieldText(
+      w,
+      f,
+      owner
+        ? {
+            title: owner.title,
+            index: owner.items.findIndex((item) => item.id === w.id),
+            total: owner.items.length,
+          }
+        : undefined,
     );
   }
   const results = query
@@ -1335,7 +1351,7 @@ function Reader() {
                   setQuery("");
                 }}
               >
-                <strong>{w.word}</strong> {displayFieldText(w, "meaning")}
+                <strong>{w.word}</strong> {displayText(w, "meaning")}
                 <small>{l.title}</small>
               </button>
             ))}
@@ -1509,6 +1525,11 @@ function Reader() {
                                     }}
                                   >
                                     <ImageOverlayContent
+                                      position={{
+                                        title: list!.title,
+                                        index: n,
+                                        total: merged.length,
+                                      }}
                                       word={w}
                                       selected={c.overlay}
                                       showIpa={c.imageIpa}
@@ -1844,7 +1865,7 @@ function Reader() {
                           )}
                           {c.mode === "image" && revealed.has(w.id) && (
                             <p>
-                              {w.word} · {displayFieldText(w, "meaning")}
+                              {w.word} · {displayText(w, "meaning")}
                               <br />
                               {w.example.en}
                             </p>

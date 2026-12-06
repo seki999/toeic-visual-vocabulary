@@ -65,11 +65,27 @@ export function fieldText(w: Word, f: Field): string {
 export function language(f: Field) {
   return f === "meaning" || f.endsWith(".zh") ? "zh-CN" : "en-US";
 }
-export function displayFieldText(w: Word, f: Field): string {
+export interface ListPosition {
+  title: string;
+  index: number;
+  total: number;
+}
+export function displayFieldText(
+  w: Word,
+  f: Field,
+  position?: ListPosition,
+): string {
   const text = fieldText(w, f);
-  return f === "meaning" && w.partOfSpeech.trim()
-    ? `${text.trimEnd()} ${w.partOfSpeech.trim()}`
-    : text;
+  if (f !== "meaning") return text;
+  return [
+    text.trimEnd(),
+    w.partOfSpeech.trim(),
+    position
+      ? `${position.title} 第${position.index + 1}个 (${position.total}个)`
+      : "",
+  ]
+    .filter(Boolean)
+    .join(" ");
 }
 export function asset(path: string, base = import.meta.env.BASE_URL) {
   return base + path.replace(/^\/+/, "");

@@ -1,5 +1,28 @@
 import { test, expect } from "@playwright/test";
 
+test("meaning shows the word's list and position in every display mode", async ({
+  page,
+}) => {
+  await page.goto("/");
+  await page.getByRole("button", { name: "List 13", exact: false }).click();
+  const card = page.locator(".card").nth(14);
+  await expect(card.locator(".field-meaning > span")).toHaveText(
+    / List 13 第15个 \(50个\)$/,
+  );
+  await page.getByRole("button", { name: "纯文字", exact: true }).click();
+  await expect(card.locator(".field-meaning > span")).toHaveText(
+    / List 13 第15个 \(50个\)$/,
+  );
+  await page.getByRole("button", { name: "纯图片", exact: true }).click();
+  await expect(card.locator('[data-field="meaning"]')).toHaveText(
+    / List 13 第15个 \(50个\)$/,
+  );
+  await page.getByRole("button", { name: "List 20", exact: false }).click();
+  await expect(
+    page.locator(".card").last().locator('[data-field="meaning"]'),
+  ).toHaveText(/ List 20 第14个 \(14个\)$/);
+});
+
 test("continuous list range advances, loops, pauses and stops", async ({
   page,
 }) => {
