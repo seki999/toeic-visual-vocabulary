@@ -7,11 +7,42 @@ import { parseDialogue } from "../src/learning/dialogueFormat";
 import { parseScenarios } from "../src/learning/scenarioFormat";
 import { playbackDefaults } from "../src/learning/types";
 import type { List } from "../src/types";
+import rootLessons from "../src/learning/rootLessons.json";
 
 const paths = readdirSync("public/data").filter(f => /^list\d+\.json$/.test(f)).sort();
 const lists: List[] = paths.map(f => JSON.parse(readFileSync("public/data/" + f, "utf8")));
 
 describe("TOEIC six-mode content", () => {
+  it("gives every word a dedicated roots lesson with its original sense and collocation", () => {
+    const words = lists.flatMap((list) => list.items);
+    expect(Object.keys(rootLessons)).toHaveLength(
+      new Set(words.map((w) => w.word.toLowerCase())).size,
+    );
+    for (const list of lists) {
+      const script = builtInScript(list, "roots")!;
+      const parsed = parseRoots(script, playbackDefaults);
+      const explanations = parsed.items.filter(
+        (item) => item.contentType === "rootsExplanation",
+      );
+      expect(explanations).toHaveLength(list.items.length);
+      list.items.forEach((word, index) => {
+        const note = (rootLessons as Record<string, string>)[
+          word.word.toLowerCase()
+        ];
+        expect(note, word.id).toBeTruthy();
+        expect(note.length, word.id).toBeGreaterThan(40);
+        expect(explanations[index].speechText, word.id).toContain(note);
+        expect(explanations[index].speechText, word.id).toContain(word.meaning);
+        expect(explanations[index].speechText).not.toMatch(
+          /本条按整词|不强行拆解/,
+        );
+      });
+    }
+    expect(rootLessons.inflammable).toContain("nonflammable");
+    expect(rootLessons.enervate).toContain("energize");
+    expect(rootLessons.desert).toContain("重音");
+    expect(rootLessons.diffuse).toContain("发音");
+  });
   it("fills every list using the original vocabulary and keeps distinct sense IDs", () => {
     expect(lists.length).toBeGreaterThanOrEqual(20);
     for (const list of lists) {

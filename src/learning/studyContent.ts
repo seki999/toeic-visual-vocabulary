@@ -2,7 +2,16 @@ import type { List, Word } from "../types";
 import { wordPattern } from "./data";
 import type { BilingualLine, LearningData, Question, RootEntry, Scenario } from "./types";
 import { toeicSample } from "./toeicSample";
+import rootLessons from "./rootLessons.json";
 
+const lessons: Record<string, string> = rootLessons;
+const partOfSpeechNames: Record<string, string> = {
+  "n.": "名词",
+  "v.": "动词",
+  "adj.": "形容词",
+  "adv.": "副词",
+  "prep.": "介词",
+};
 const clean = (value: string) => value.replace(/\s+/g, " ").trim();
 const current = (word: Word) => clean(word.meaning);
 const ipa = (value: string) => value.replace(/^[/[]|[/\]]$/g, "").trim();
@@ -43,10 +52,11 @@ function formation(word: Word) {
     return formations[word.word.toLowerCase()];
 }
 function rootMemo(word: Word) {
-  return formation(word)?.mnemonic ??
-    (usable(word.collocation.en) && usable(word.collocation.zh)
-      ? `本条按整词和搭配记忆：${clean(word.collocation.en)}，即${clean(word.collocation.zh)}。`
-      : "本条按整词和语境记忆，不强行拆解。");
+  const lesson = lessons[word.word.toLowerCase()];
+  const collocation = usable(word.collocation.en) && usable(word.collocation.zh)
+    ? `本条搭配 ${clean(word.collocation.en)}，表示${clean(word.collocation.zh)}。`
+    : "";
+  return [lesson ?? formation(word)?.mnemonic, collocation].filter(Boolean).join(" ");
 }
 type EditableMode = "listening" | "roots" | "dialogue" | "scenarios";
 function promptPair(word: Word) {
@@ -68,7 +78,7 @@ export function builtInScript(list: List, mode: EditableMode) {
     ].join("\n");
     if (mode === "roots") return [
       `Speaker 1: /${us}/`, `Speaker 1: "${word}"`,
-      `Speaker 2: ${w.partOfSpeech} ${current(w)}。 ${rootMemo(w)}`,
+      `Speaker 2: ${partOfSpeechNames[w.partOfSpeech] ?? w.partOfSpeech}，${current(w)}。 ${rootMemo(w)}`,
     ].join("\n");
     const pair = promptPair(w);
     return [
@@ -136,7 +146,7 @@ export function learningFromList(list: List): LearningData {
   const roots = list.items.map((word): RootEntry => {
     const known = formation(word);
     return {
-      wordId: word.id, reviewed: !!known,
+      wordId: word.id, reviewed: Object.hasOwn(rootLessons, word.word.toLowerCase()) || !!known,
       parts: known?.parts ?? [{text:word.word,kind:"whole",meaning:current(word)}],
       etymology:"", mnemonic:rootMemo(word), relatives:[], synonyms:[], antonyms:[], sources:[],
     };

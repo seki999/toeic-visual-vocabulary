@@ -1,4 +1,35 @@
 import { expect, test } from "@playwright/test";
+import { readFileSync } from "node:fs";
+import type { Manifest } from "../../src/types";
+
+test("regenerated roots lessons cover all lists and can replace an older browser draft", async ({
+  page,
+}) => {
+  const manifest = JSON.parse(
+    readFileSync("public/data/manifest.json", "utf8"),
+  ) as Manifest;
+  await page.addInitScript(() => {
+    localStorage.setItem(
+      "toeic-custom-text:list01:roots",
+      'Speaker 1: "abstain"\nSpeaker 2: My earlier custom lesson',
+    );
+  });
+  await page.goto("/#/learn/list01/roots");
+  const content = page.getByLabel("学习内容", { exact: true });
+  await expect(content).toHaveValue(/My earlier custom lesson/);
+  page.on("dialog", (dialog) => dialog.accept());
+  await page.getByRole("button", { name: "恢复网站内容", exact: true }).click();
+  await expect(content).toHaveValue(/abstinence/);
+  for (const entry of manifest.lists) {
+    await page.getByLabel("切换 List").selectOption(entry.id);
+    await expect(
+      page.getByRole("status").filter({ hasText: `已识别 ${entry.count} 组` }),
+    ).toBeVisible();
+    const text = await content.inputValue();
+    expect(text).not.toMatch(/本条按整词|不强行拆解/);
+    expect(text.match(/^Speaker 2:/gm)).toHaveLength(entry.count);
+  }
+});
 
 const names = ["声音记忆", "朗读记忆", "词根词缀记忆", "对话记忆", "多场景记忆", "托业实战"];
 const modes = ["listening", "speaking", "roots", "dialogue", "scenarios", "toeic"];

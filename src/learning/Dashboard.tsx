@@ -17,7 +17,7 @@ export function Dashboard({ list, data }: { list: List; data: LearningData }) {
   const available: Record<string, string> = {
     listening: `${list.items.length} / ${list.items.length} 词条`,
     speaking: `${list.items.length} / ${list.items.length} 词条`,
-    roots: `${data.roots.filter((row) => row.reviewed).length} / ${list.items.length} 词条有构词讲解`,
+    roots: `${data.roots.filter((row) => row.reviewed).length} / ${list.items.length} 逐词讲解`,
     dialogue: `${rows.filter((row) => row.dialogues).length} / ${list.items.length} 词条覆盖`,
     scenarios: `${data.scenarios.length} 场景 · ${rows.filter((row) => row.scenes.length).length} / ${list.items.length} 词条`,
     toeic: `${data.toeic.length} 题 · ${rows.filter((row) => row.tested).length} / ${list.items.length} 实际考查`,
@@ -215,7 +215,7 @@ export function LearningReport({
                     </td>
                   ))}
                   <td>
-                    词根词缀 {row.root ? "有构词讲解" : "整词与搭配"}
+                    词根词缀 {row.root ? "有逐词讲解" : "整词与搭配"}
                     <br />
                     对话 {row.dialogues} 句<br />
                     {row.scenes
