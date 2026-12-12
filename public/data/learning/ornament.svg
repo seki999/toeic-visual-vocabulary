@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="380" viewBox="0 0 640 380" role="img">
+  <title>TOEIC picture practice</title>
+  <rect width="640" height="380" fill="#15454a"/>
+  <radialGradient id="gold" cx="35%" cy="27%">
+    <stop stop-color="#fff2a4" offset="0"/><stop stop-color="#d58a36" offset="1"/>
+  </radialGradient>
+  <g stroke="#2b644e" stroke-linecap="round">
+    <path d="M-5 49 Q167 139 415 82T660 88" stroke="#5a3e2f" stroke-width="31" fill="none"/>
+    <path d="M45 66l55 42m8-31 53 56m9-43 58 47m17-42 65 49m19-52 58 38m23-58 67 47m40-54 58 46m32-47 59 56" stroke-width="17"/>
+    <path d="M65 77l44-44m8 59 52-53m14 61 64-59m-1 62 70-45m10 40 55-61m19 52 57-52m24 39 59-44m19 45 71-47" stroke-width="12"/>
+  </g>
+  <path d="M310 108v86" stroke="#f9d77e" stroke-width="4"/>
+  <rect x="293" y="184" width="34" height="20" rx="5" fill="#eaddac"/>
+  <circle cx="310" cy="266" r="66" fill="url(#gold)"/>
+  <path d="M268 256q45-38 92-10" fill="none" stroke="#fff6ca" stroke-width="6" opacity=".65"/>
+</svg>
