@@ -214,7 +214,8 @@ test("landscape playback hides controls and gives the current image the availabl
   expect(hidden!.y).toBeGreaterThanOrEqual(0);
   expect(hidden!.y + hidden!.height).toBeLessThanOrEqual(300);
   await page.screenshot({ path: "test-results/landscape-playback-hidden.png" });
-  await image.click({ position: { x: 10, y: 10 } });
+  // Large overlay text may cover the image; a tap there must still work.
+  await page.mouse.click(hidden!.x + 10, hidden!.y + 10);
   await expect(page.locator(".player-bar")).toBeVisible();
   await expect(page.locator(".player-word small").first()).toContainText(
     "1 / 50",

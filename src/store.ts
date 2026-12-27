@@ -41,8 +41,8 @@ export interface Settings {
 }
 export const defaults: Settings = {
   mode: "both",
-  font: 18,
-  ratio: 55,
+  font: 30,
+  ratio: 60,
   visible: [
     "word",
     "meaning",
@@ -56,7 +56,7 @@ export const defaults: Settings = {
   imagePosition: true,
   overlayPosition: "bottom",
   overlayColor: "#ff4d4f",
-  overlaySize: 24,
+  overlaySize: 30,
   overlayBackground: 0.65,
   reveal: false,
   order: [...fields],
@@ -105,7 +105,7 @@ export const useStore = create<{
     }),
     {
       name: "toeic-settings-v1",
-      version: 7,
+      version: 8,
       // Upgrade the former default without replacing a custom reading order.
       migrate: (persisted, version) => {
         const state = persisted as { settings?: Partial<Settings> };
@@ -118,6 +118,16 @@ export const useStore = create<{
             ...previous,
             ...(previous.continuousLists ? { allLists: false } : {}),
             ...(version < 3 ? { enRate: 0.8, zhRate: 1.2, wake: true } : {}),
+            // Move untouched former default sizes to the new defaults.
+            ...(version < 8 && (previous.font ?? 18) === 18
+              ? { font: defaults.font }
+              : {}),
+            ...(version < 8 && (previous.overlaySize ?? 24) === 24
+              ? { overlaySize: defaults.overlaySize }
+              : {}),
+            ...(version < 8 && (previous.ratio ?? 55) === 55
+              ? { ratio: defaults.ratio }
+              : {}),
             ...(!previous.order || oldDefault ? { order: [...fields] } : {}),
             ...(!previous.overlay || previous.overlay.join(",") === "word"
               ? { overlay: [...fields], imageIpa: true }

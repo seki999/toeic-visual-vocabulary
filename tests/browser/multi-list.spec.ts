@@ -7,6 +7,48 @@ const source: List = JSON.parse(
   readFileSync("public/data/list01.json", "utf8"),
 );
 
+for (const [name, saved, reading, overlaySize, ratio] of [
+  ["a new visitor", null, "30", "30px", "60"],
+  [
+    "saved former defaults",
+    { font: 18, overlaySize: 24, ratio: 55 },
+    "30",
+    "30px",
+    "60",
+  ],
+  [
+    "saved custom sizes",
+    { font: 22, overlaySize: 36, ratio: 45 },
+    "22",
+    "36px",
+    "45",
+  ],
+] as const)
+  test(`display defaults apply and custom sizes are kept: ${name}`, async ({
+    page,
+  }) => {
+    await page.addInitScript((settings) => {
+      if (settings && !localStorage.getItem("toeic-settings-v1"))
+        localStorage.setItem(
+          "toeic-settings-v1",
+          JSON.stringify({ version: 7, state: { settings } }),
+        );
+    }, saved);
+    await page.goto("/");
+    await page.getByRole("button", { name: "显示设置", exact: true }).click();
+    await expect(page.getByRole("slider", { name: /字体大小/ })).toHaveValue(
+      reading,
+    );
+    await expect(page.getByRole("slider", { name: /文字区域/ })).toHaveValue(
+      ratio,
+    );
+    await page.getByRole("button", { name: "纯图片", exact: true }).click();
+    await expect(page.locator(".card .overlay").first()).toHaveCSS(
+      "font-size",
+      overlaySize,
+    );
+  });
+
 test("edited font sizes take effect in real fullscreen without leaving the input", async ({
   page,
 }) => {
