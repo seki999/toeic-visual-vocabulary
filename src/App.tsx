@@ -109,12 +109,14 @@ function NumericSettingInput({
   max,
   step,
   onCommit,
+  commitOnChange = false,
 }: {
   value: number;
   min: number;
   max: number;
   step: number;
   onCommit: (value: number) => void;
+  commitOnChange?: boolean;
 }) {
   const [draft, setDraft] = useState(String(value));
   useEffect(() => setDraft(String(value)), [value]);
@@ -135,7 +137,21 @@ function NumericSettingInput({
       max={max}
       step={step}
       value={draft}
-      onChange={(event) => setDraft(event.target.value)}
+      onChange={(event) => {
+        const next = event.target.value;
+        setDraft(next);
+        const parsed = Number(next);
+        if (
+          commitOnChange &&
+          next.trim() !== "" &&
+          Number.isFinite(parsed) &&
+          parsed >= min &&
+          parsed <= max &&
+          parsed !== value
+        ) {
+          onCommit(parsed);
+        }
+      }}
       onBlur={commit}
       onKeyDown={(event) => {
         if (event.key === "Enter") event.currentTarget.blur();
@@ -1152,13 +1168,18 @@ function Reader() {
               <>
                 <div className="settings-grid">
                   <label>
-                    字体大小 {c.font}px
+                    字体大小 {c.mode === "image" ? c.overlaySize : c.font}px
                     <input
                       type="range"
-                      min="14"
-                      max="30"
-                      value={c.font}
-                      onChange={(e) => set({ font: +e.target.value })}
+                      min="12"
+                      max="48"
+                      value={c.mode === "image" ? c.overlaySize : c.font}
+                      onChange={(e) =>
+                        set({
+                          font: +e.target.value,
+                          overlaySize: +e.target.value,
+                        })
+                      }
                     />
                   </label>
                   <label>
@@ -1207,6 +1228,7 @@ function Reader() {
                     覆盖文字大小
                     <NumericSettingInput
                       value={c.overlaySize}
+                      commitOnChange
                       min={12}
                       max={48}
                       step={1}

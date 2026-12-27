@@ -7,6 +7,44 @@ const source: List = JSON.parse(
   readFileSync("public/data/list01.json", "utf8"),
 );
 
+test("edited font sizes take effect in real fullscreen without leaving the input", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 1440, height: 900 });
+  await page.goto("/");
+  await page.getByRole("button", { name: "显示设置", exact: true }).click();
+  await page.getByRole("slider", { name: /字体大小/ }).fill("28");
+  await page.getByRole("button", { name: "纯图片", exact: true }).click();
+  const overlay = page.locator(".card .overlay").first();
+  await expect(overlay).toHaveCSS("font-size", "28px");
+  await page.getByRole("button", { name: "进入全屏", exact: true }).click();
+  await expect
+    .poll(() => page.evaluate(() => !!document.fullscreenElement))
+    .toBe(true);
+  await expect(overlay).toHaveCSS("font-size", "28px");
+  const size = page.getByLabel("覆盖文字大小", { exact: true });
+  await size.fill("42");
+  await expect(size).toBeFocused();
+  await expect(overlay).toHaveCSS("font-size", "42px");
+  await expect(page.getByRole("slider", { name: /字体大小/ })).toHaveValue(
+    "42",
+  );
+  await size.fill("");
+  await expect(overlay).toHaveCSS("font-size", "42px");
+  await size.fill("36");
+  await expect(overlay).toHaveCSS("font-size", "36px");
+  await page
+    .getByRole("button", { name: "退出全屏", exact: true })
+    .first()
+    .click();
+  await expect(overlay).toHaveCSS("font-size", "36px");
+  await page.reload();
+  await expect(page.locator(".card .overlay").first()).toHaveCSS(
+    "font-size",
+    "36px",
+  );
+});
+
 test("CET4 overlay options preserve fullscreen size and independently toggle list positions", async ({
   page,
 }) => {
