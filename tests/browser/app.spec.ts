@@ -1,26 +1,23 @@
 import { test, expect } from "@playwright/test";
 
-test("meaning shows the word's list and position in every display mode", async ({
+test("image position matches CET4 while meanings show only meaning and part of speech", async ({
   page,
 }) => {
   await page.goto("/");
   await page.getByRole("button", { name: "List 13", exact: false }).click();
   const card = page.locator(".card").nth(14);
-  await expect(card.locator(".field-meaning > span")).toHaveText(
-    / List 13 第15个 \(50个\)$/,
-  );
+  await expect(card.locator("h2 em")).toHaveText(/[a-z]+\./);
+  await expect(card.locator(".card-top > span").nth(1)).toHaveText(/[a-z]+\./);
+  await expect(card.locator(".field-meaning > span")).toHaveText(/ [a-z]+\.$/);
   await page.getByRole("button", { name: "纯文字", exact: true }).click();
-  await expect(card.locator(".field-meaning > span")).toHaveText(
-    / List 13 第15个 \(50个\)$/,
-  );
+  await expect(card.locator(".field-meaning > span")).toHaveText(/ [a-z]+\.$/);
   await page.getByRole("button", { name: "纯图片", exact: true }).click();
-  await expect(card.locator('[data-field="meaning"]')).toHaveText(
-    / List 13 第15个 \(50个\)$/,
-  );
+  await expect(card.locator(".image-position")).toHaveText("list13(15)");
+  await expect(card.locator(".overlay-row").nth(1)).toContainText("list13(15)");
   await page.getByRole("button", { name: "List 20", exact: false }).click();
   await expect(
-    page.locator(".card").last().locator('[data-field="meaning"]'),
-  ).toHaveText(/ List 20 第14个 \(14个\)$/);
+    page.locator(".card").last().locator(".image-position"),
+  ).toHaveText("list20(14)");
 });
 
 test("continuous list range advances, loops, pauses and stops", async ({
@@ -59,6 +56,7 @@ test("continuous list range advances, loops, pauses and stops", async ({
   await page.getByLabel("字段间隔 (毫秒)").fill("0");
   await page.getByLabel("词条间隔 (毫秒)").fill("0");
   await page.getByLabel("连续播放多个 List").check();
+  await page.getByLabel("循环播放", { exact: true }).uncheck();
   await page.getByLabel("结束 List", { exact: true }).selectOption("list03");
   await page.getByRole("button", { name: "播放", exact: true }).click();
   for (const title of ["List 02", "List 03"]) {

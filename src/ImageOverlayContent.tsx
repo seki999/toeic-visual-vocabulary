@@ -1,9 +1,4 @@
-import {
-  displayFieldText,
-  type Field,
-  type Word,
-  type ListPosition,
-} from "./types";
+import { fieldText, displayFieldText, type Field, type Word } from "./types";
 
 const rows: Field[][] = [
   ["word", "meaning"],
@@ -16,18 +11,19 @@ export function ImageOverlayContent({
   word,
   selected,
   showIpa,
-  position,
+  positionLabel,
 }: {
   word: Word;
   selected: Field[];
   showIpa: boolean;
-  position: ListPosition;
+  positionLabel?: string;
 }) {
   const ipa = showIpa && (word.ipa.uk || word.ipa.us);
   return rows.map((fields, index) => {
     if (
       !fields.some((field) => selected.includes(field)) &&
-      !(index === 0 && ipa)
+      !(index === 0 && ipa) &&
+      !(index === 1 && positionLabel)
     )
       return null;
     return (
@@ -42,9 +38,22 @@ export function ImageOverlayContent({
             )}
             {selected.includes(field) && (
               <span data-field={field}>
-                {displayFieldText(word, field, position)}
+                {field === "meaning"
+                  ? displayFieldText(word, "meaning")
+                  : fieldText(word, field)}
+                {field === "collocation.zh" && positionLabel && (
+                  <>
+                    {" "}
+                    <span className="image-position">{positionLabel}</span>
+                  </>
+                )}
               </span>
             )}
+            {field === "collocation.zh" &&
+              !selected.includes(field) &&
+              positionLabel && (
+                <span className="image-position">{positionLabel}</span>
+              )}
           </span>
         ))}
       </div>

@@ -60,13 +60,6 @@ describe("speech state machine", () => {
   beforeEach(() => vi.useFakeTimers());
   it("shows part of speech after meaning while speech reads only the meaning", () => {
     expect(displayFieldText(word, "meaning")).toBe("戒除 v.");
-    expect(
-      displayFieldText(word, "meaning", {
-        title: "List 13",
-        index: 14,
-        total: 50,
-      }),
-    ).toBe("戒除 v. List 13 第15个 (50个)");
     expect(displayFieldText(word, "word")).toBe("abstain");
     const m = mock();
     m.player.play([word], 0, { ...defaults, order: ["meaning"] });
@@ -169,6 +162,7 @@ describe("speech state machine", () => {
       ...defaults,
       order: ["word"],
       fieldRepeat: 2,
+      loop: false,
       gap: 0,
     });
     m.spoken[0].onend();

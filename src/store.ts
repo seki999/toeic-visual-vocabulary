@@ -8,6 +8,7 @@ export interface Settings {
   visible: Field[];
   overlay: Field[];
   imageIpa: boolean;
+  imagePosition: boolean;
   overlayPosition: "top" | "center" | "bottom";
   overlayColor: string;
   overlaySize: number;
@@ -26,6 +27,7 @@ export interface Settings {
   gap: number;
   itemGap: number;
   loop: boolean;
+  allLists: boolean;
   currentOnly: boolean;
   continuousLists: boolean;
   startList: string;
@@ -51,6 +53,7 @@ export const defaults: Settings = {
   ],
   overlay: [...fields],
   imageIpa: true,
+  imagePosition: true,
   overlayPosition: "bottom",
   overlayColor: "#ff4d4f",
   overlaySize: 24,
@@ -68,7 +71,8 @@ export const defaults: Settings = {
   fieldRepeat: 1,
   gap: 300,
   itemGap: 500,
-  loop: false,
+  loop: true,
+  allLists: true,
   currentOnly: false,
   continuousLists: false,
   startList: "list01",
@@ -101,7 +105,7 @@ export const useStore = create<{
     }),
     {
       name: "toeic-settings-v1",
-      version: 6,
+      version: 7,
       // Upgrade the former default without replacing a custom reading order.
       migrate: (persisted, version) => {
         const state = persisted as { settings?: Partial<Settings> };
@@ -112,6 +116,7 @@ export const useStore = create<{
           settings: {
             ...defaults,
             ...previous,
+            ...(previous.continuousLists ? { allLists: false } : {}),
             ...(version < 3 ? { enRate: 0.8, zhRate: 1.2, wake: true } : {}),
             ...(!previous.order || oldDefault ? { order: [...fields] } : {}),
             ...(!previous.overlay || previous.overlay.join(",") === "word"

@@ -1,4 +1,11 @@
-import { lazy, Suspense, useEffect, useRef, useState, type CSSProperties } from "react";
+import {
+  lazy,
+  Suspense,
+  useEffect,
+  useRef,
+  useState,
+  type CSSProperties,
+} from "react";
 import { useNavigate, useParams, Routes, Route } from "react-router-dom";
 import {
   BookOpen,
@@ -505,7 +512,9 @@ function Reader() {
   function play(n = index) {
     setFollowing(true);
     let selectedLists = list ? [list] : [];
-    if (c.continuousLists && !c.currentOnly) {
+    if (c.allLists && !c.currentOnly) {
+      selectedLists = lists;
+    } else if (c.continuousLists && !c.currentOnly) {
       const start = lists.findIndex((entry) => entry.id === c.startList);
       const end = lists.findIndex((entry) => entry.id === c.endList);
       if (start < 0 || end < start) {
@@ -581,20 +590,7 @@ function Reader() {
     );
   }
   function displayText(w: Word, f: Field) {
-    const owner = lists.find((entry) =>
-      entry.items.some((item) => item.id === w.id),
-    );
-    return displayFieldText(
-      w,
-      f,
-      owner
-        ? {
-            title: owner.title,
-            index: owner.items.findIndex((item) => item.id === w.id),
-            total: owner.items.length,
-          }
-        : undefined,
-    );
+    return displayFieldText(w, f);
   }
   const results = query
     ? lists.flatMap((l) =>
@@ -1038,11 +1034,28 @@ function Reader() {
                   <label>
                     <input
                       type="checkbox"
+                      checked={c.allLists}
+                      disabled={c.currentOnly}
+                      onChange={(e) =>
+                        set({
+                          allLists: e.target.checked,
+                          ...(e.target.checked
+                            ? { continuousLists: false }
+                            : {}),
+                        })
+                      }
+                    />
+                    跨 List 连续播放
+                  </label>
+                  <label>
+                    <input
+                      type="checkbox"
                       checked={c.continuousLists}
+                      disabled={c.currentOnly}
                       onChange={(e) =>
                         set({
                           continuousLists: e.target.checked,
-                          ...(e.target.checked ? { currentOnly: false } : {}),
+                          ...(e.target.checked ? { allLists: false } : {}),
                         })
                       }
                     />
@@ -1113,9 +1126,6 @@ function Reader() {
                         onChange={(e) =>
                           set({
                             [k]: e.target.checked,
-                            ...(k === "currentOnly" && e.target.checked
-                              ? { continuousLists: false }
-                              : {}),
                           })
                         }
                       />
@@ -1129,6 +1139,11 @@ function Reader() {
                     </label>
                   ))}
                 </div>
+                <p className="hint">
+                  跨 List 连续播放会按列表顺序自动切换；同时勾选循环播放后，
+                  最后一个 List 播完会回到 List
+                  01。只播放当前词汇时，按当前词条播放。
+                </p>
                 <p className="hint">
                   播放时默认保持屏幕常亮，暂停或停止后释放；切到其他应用时可能自动释放。可取消勾选关闭此功能。浏览器和手机省电策略可能限制屏幕常亮，锁屏后的连续朗读仍由系统决定。
                 </p>
@@ -1249,6 +1264,14 @@ function Reader() {
                 </label>
                 <h3>图片覆盖字段</h3>
                 <div className="checks">
+                  <label>
+                    <input
+                      type="checkbox"
+                      checked={c.imagePosition}
+                      onChange={(e) => set({ imagePosition: e.target.checked })}
+                    />
+                    List 与单词序号（不朗读）
+                  </label>
                   {fields.map((f) => (
                     <label key={f}>
                       <input
@@ -1387,7 +1410,9 @@ function Reader() {
                 <div className="card-top">
                   <span>{String(n + 1).padStart(2, "0")}</span>
                   <span>
-                    {index === n && status === "playing" ? "正在朗读" : ""}
+                    {index === n && status === "playing"
+                      ? "正在朗读"
+                      : w.partOfSpeech}
                   </span>
                   <button
                     aria-label={`朗读 ${w.word}`}
@@ -1404,7 +1429,10 @@ function Reader() {
                     <div className="word-content">
                       {c.visible.includes("word") && (
                         <>
-                          <h2>{w.word}</h2>
+                          <h2>
+                            {w.word}
+                            <em>{w.partOfSpeech}</em>
+                          </h2>
                           <div className="ipa">
                             UK {w.ipa.uk} <span>US {w.ipa.us}</span>
                           </div>
@@ -1528,11 +1556,11 @@ function Reader() {
                                     }}
                                   >
                                     <ImageOverlayContent
-                                      position={{
-                                        title: list!.title,
-                                        index: n,
-                                        total: merged.length,
-                                      }}
+                                      positionLabel={
+                                        c.imagePosition
+                                          ? `${listId}(${n + 1})`
+                                          : undefined
+                                      }
                                       word={w}
                                       selected={c.overlay}
                                       showIpa={c.imageIpa}
@@ -1847,7 +1875,13 @@ function Reader() {
                           </div>
                         ))
                       ) : (
-                        <div className="empty-image">
+                        <div
+                          className="empty-image"
+                          onClick={() => {
+                            if (c.reveal)
+                              setRevealed((s) => new Set(s).add(w.id));
+                          }}
+                        >
                           <div className="empty-icon">
                             <ImagePlus size={28} />
                           </div>
@@ -1857,22 +1891,39 @@ function Reader() {
                               ? "拖拽图片到此处，或选中卡片后粘贴"
                               : "开启图片编辑，建立你的视觉记忆"}
                           </small>
-                          {c.mode === "image" && (
-                            <button
-                              onClick={() =>
-                                setRevealed((s) => new Set(s).add(w.id))
-                              }
-                            >
-                              揭示答案
-                            </button>
-                          )}
-                          {c.mode === "image" && revealed.has(w.id) && (
-                            <p>
-                              {w.word} · {displayText(w, "meaning")}
-                              <br />
-                              {w.example.en}
-                            </p>
-                          )}
+                          {c.mode === "image" &&
+                            c.reveal &&
+                            !revealed.has(w.id) && (
+                              <button
+                                onClick={() =>
+                                  setRevealed((s) => new Set(s).add(w.id))
+                                }
+                              >
+                                揭示答案
+                              </button>
+                            )}
+                          {c.mode === "image" &&
+                            (!c.reveal || revealed.has(w.id)) && (
+                              <div
+                                className={`overlay ${c.overlayPosition}`}
+                                style={{
+                                  color: c.overlayColor,
+                                  fontSize: c.overlaySize,
+                                  background: `rgba(0,0,0,${c.overlayBackground})`,
+                                }}
+                              >
+                                <ImageOverlayContent
+                                  word={w}
+                                  selected={c.overlay}
+                                  showIpa={c.imageIpa}
+                                  positionLabel={
+                                    c.imagePosition
+                                      ? `${listId}(${n + 1})`
+                                      : undefined
+                                  }
+                                />
+                              </div>
+                            )}
                         </div>
                       )}
                       {editing && w.images.length === 0 && (
